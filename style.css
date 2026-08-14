@@ -1,0 +1,173 @@
+body {
+    background-color: skyblue;
+}
+/* Popular Destination */
+ .destination {
+    float: left;
+    width: 30%;
+    margin: 1.5%;
+    padding: 0;
+    box-sizing: border-box;
+    height: 400px;
+}
+
+.destination img {
+    width: 500px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.Title {
+     text-align: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+/* Holiday packages */
+.holiday {
+    text-align: left;
+    color: skyblue;
+    margin-top: 20px;
+    margin-bottom: 20px 0;
+}
+
+.table {
+    width: 70%;
+    margin: left;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.table th,
+.table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.table th {
+    background-color: skyblue;
+    color: white;
+}
+.table tr:hover {
+    background-color: black;
+}
+
+.table + p {
+    text-align: left;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+.head h1 {
+    margin: 0;
+    color: white;
+}
+.text{
+    margin-bottom: 0px;
+    margin-top: 35px;
+}
+h1{
+ text-align: center;
+}
+.reviews {
+    text-align: center;
+    padding: 40px;
+    background-color: skyblue;
+}
+
+.reviews h3 {
+    color: #1e88e5;
+    margin-bottom: 30px;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.review {
+    background-color: skyblue;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.review h4 {
+    color: #2e7d32;
+}
+
+.stars {
+    color: black;
+    font-size: 20px;
+}
+
+.review p {
+    line-height: 1.5;
+}
+h2 {
+    text-align: center;
+    color: skyblue;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+ul {
+    padding: 0 50px;
+}
+
+li {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+li strong {
+    color:black;
+}
+/* Contact Info */
+.contact-section {
+    background-color: green;
+    color: greenyellow;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.contact-column {
+    width: 22%;
+}
+
+.contact-column h3 {
+    text-decoration: underline;
+    margin-bottom: 15px;
+}
+
+.contact-column p {
+    line-height: 1.5;
+}
+
+.contact-column button {
+    background-color: skyblue;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.contact-column button:hover {
+    background-color:green ;
+}
+.h3{
+text-align: center;
+color: skyblue;
+}
+
+
+
+
+
+
+
+
